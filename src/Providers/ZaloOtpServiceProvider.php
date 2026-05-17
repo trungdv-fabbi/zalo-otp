@@ -16,7 +16,7 @@ class ZaloOtpServiceProvider extends ServiceProvider
             return new ZaloClient;
         });
         $this->mergeConfigFrom(
-            __DIR__.'/../config/zalo-otp.php', 'zalo-otp'
+            __DIR__.'/../Config/zalo-otp.php', 'zalo-otp'
         );
     }
 
@@ -26,7 +26,7 @@ class ZaloOtpServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->publishes([
-            __DIR__.'/../config/zalo-otp.php' => config_path('zalo-otp.php'),
+            __DIR__.'/../Config/zalo-otp.php' => config_path('zalo-otp.php'),
         ], 'config');
     }
 }
